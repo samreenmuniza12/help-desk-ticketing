@@ -1,8 +1,10 @@
+import express from "express";
 import { connectDB } from "./config/db.js";
 import { env } from "./config/env.js";
 import { createApp } from "./createApp.js";
 
-const app = createApp();
+const app = express();
+createApp(app);
 
 // On Vercel the platform runs the exported app. Locally we start our own server.
 if (!process.env.VERCEL) {

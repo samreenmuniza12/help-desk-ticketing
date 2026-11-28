@@ -10,9 +10,7 @@ import ticketRoutes from "./routes/tickets.js";
 import userRoutes from "./routes/users.js";
 import { HttpError } from "./utils/errors.js";
 
-export function createApp() {
-  const app = express();
-
+export function createApp(app = express()) {
   // Vercel and most hosts sit behind a proxy. Needed for correct client IPs in rate limiting.
   if (env.NODE_ENV === "production") app.set("trust proxy", 1);
 
