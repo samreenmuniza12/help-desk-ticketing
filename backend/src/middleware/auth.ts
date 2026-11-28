@@ -1,5 +1,6 @@
 import type { Request, RequestHandler } from "express";
 import { User, type Role, type UserDoc } from "../models/User.js";
+import type {} from "../types/express.js";
 import { HttpError } from "../utils/errors.js";
 import { verifyToken } from "../utils/token.js";
 
