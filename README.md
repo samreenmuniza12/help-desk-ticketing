@@ -2,9 +2,11 @@
 
 A full-stack support ticketing app. Employees raise requests, support agents work through a shared queue, and everyone follows the conversation on each ticket.
 
-**Live demo:** _add your Vercel link here_
+**[Open the live Help Desk](https://help-desk-ticketing-ycaw.vercel.app/login)**
 
-![Dashboard](docs/screenshots/dashboard.png)
+Sign in or create a customer account to submit a ticket and follow its progress.
+
+![Help Desk sign-in page](docs/screenshots/login.png)
 
 ## What it does
 
